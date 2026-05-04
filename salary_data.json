@@ -1,0 +1,56 @@
+{
+  "users": {
+    "admin": {
+      "password": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+      "role": "admin",
+      "name": "Admin User"
+    },
+    "john": {
+      "password": "b4b597c714a8f49103da4dab0266af0ee0ae4f8575250a84855c3d76941cd422",
+      "role": "employee",
+      "name": "John Mwangi"
+    },
+    "sarah": {
+      "password": "dd7f6bfb6e0d8bcd754e97cae4975c07996f00508f8346d649c5814e19c3f9b9",
+      "role": "employee",
+      "name": "Sarah Kamau"
+    },
+    "frankline": {
+      "password": "f0c6970acc654cdf598b5732e05b5af8dce492ea2091ce3ee75741f9f5ea2835",
+      "role": "employee",
+      "name": "Frankline Machani"
+    }
+  },
+  "employees": {
+    "john": {
+      "name": "John Mwangi",
+      "department": "Engineering",
+      "position": "Software Engineer",
+      "basic_salary": 85000,
+      "housing_allowance": 15000,
+      "transport_allowance": 5000,
+      "advances": [],
+      "salary_history": []
+    },
+    "sarah": {
+      "name": "Sarah Kamau",
+      "department": "Marketing",
+      "position": "Marketing Manager",
+      "basic_salary": 95000,
+      "housing_allowance": 20000,
+      "transport_allowance": 8000,
+      "advances": [],
+      "salary_history": []
+    },
+    "frankline": {
+      "name": "Frankline Machani",
+      "department": "To be assigned",
+      "position": "New Employee",
+      "basic_salary": 0,
+      "housing_allowance": 0,
+      "transport_allowance": 0,
+      "advances": [],
+      "salary_history": []
+    }
+  }
+}
